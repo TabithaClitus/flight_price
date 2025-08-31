@@ -1,3 +1,5 @@
+APP LINK:https://flightprice-3jqhsq87quzqmqcyjeubes.streamlit.app/
+
 ✈️ Flight Price Prediction
 
 This project predicts flight ticket prices based on multiple features such as airline, source city, destination city, number of stops, class, departure/arrival time, duration, and days left before departure.

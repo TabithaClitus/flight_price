@@ -63,3 +63,23 @@ Average price by stops
 Price trend vs days left
 
 Heatmap of routes (Source → Destination)
+
+<img width="871" height="599" alt="image" src="https://github.com/user-attachments/assets/b694744f-7e91-4509-bc4d-b545e2a43137" />
+
+<img width="561" height="396" alt="image" src="https://github.com/user-attachments/assets/b99a6efd-7ac9-42a5-bb39-ff1b7f80c514" />
+
+<img width="871" height="550" alt="image" src="https://github.com/user-attachments/assets/88920c2b-2afa-4b9c-b034-dd1708dec94a" />
+
+<img width="561" height="396" alt="image" src="https://github.com/user-attachments/assets/c188f0fc-ef11-4242-ab74-54bc0a1261c5" />
+
+<img width="716" height="539" alt="image" src="https://github.com/user-attachments/assets/76c71ba8-eb99-4a4c-8742-0a73989ea1e0" />
+
+<img width="937" height="550" alt="image" src="https://github.com/user-attachments/assets/b87ab51d-c7f4-4462-857f-1bb9e5803e50" />
+
+📝 Conclusion
+
+This project demonstrates how machine learning can be applied to predict flight prices using historical data. After experimenting with multiple algorithms, Gradient Boosting provided the best results with an R² score of ~0.946, showing that the model can capture most of the variation in ticket prices.
+
+The interactive Streamlit app allows users to input flight details (such as airline, stops, departure time, and days left) and instantly get a predicted price, making it practical and user-friendly.
+
+Overall, this project highlights the importance of feature engineering, model selection, and hyperparameter tuning in building accurate prediction systems. With further improvements, such as integrating real-time flight data and advanced models like XGBoost or LightGBM, this system can be scaled into a robust real-world application.

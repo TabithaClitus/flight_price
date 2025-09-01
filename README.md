@@ -78,6 +78,13 @@ Heatmap of routes (Source → Destination)
 
 <img width="937" height="550" alt="image" src="https://github.com/user-attachments/assets/b87ab51d-c7f4-4462-857f-1bb9e5803e50" />
 
+VISUAL REPRESENTATION:
+
+<img width="1979" height="1180" alt="image" src="https://github.com/user-attachments/assets/94933a9a-fb06-4568-bb69-d4d22f13f322" />
+
+<img width="1697" height="1301" alt="image" src="https://github.com/user-attachments/assets/0614a506-6132-4a4c-9873-fa6a3451310f" />
+
+
 📝 Conclusion
 
 This project demonstrates how machine learning can be applied to predict flight prices using historical data. After experimenting with multiple algorithms, Gradient Boosting provided the best results with an R² score of ~0.946, showing that the model can capture most of the variation in ticket prices.
